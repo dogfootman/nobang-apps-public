@@ -1,0 +1,5 @@
+*.jks
+*.p12
+*.keystore
+*.key
+.DS_Store
